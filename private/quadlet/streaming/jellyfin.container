@@ -25,7 +25,7 @@ PublishPort=7359:7359/udp
 # Storage
 Volume=%h/.appdata/seterlab/streaming/jellyfin/config:/config:Z
 Volume=%h/.appdata/seterlab/streaming/jellyfin/cache:/cache:Z
-Volume=/data/seterlab/streaming/data/media:/data/media:ro,z
+Volume=/data/seterlab/streaming/data/media:/data/media:z
 
 [Service]
 Restart=always
