@@ -4,6 +4,7 @@ Description=Nginx reverse proxy
 [Container]
 Image=docker.io/library/nginx:stable-trixie
 ContainerName=nginx
+HostName=nginx
 AutoUpdate=registry
 
 Network=homepage.network
