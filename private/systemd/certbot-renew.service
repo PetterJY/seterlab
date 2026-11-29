@@ -1,0 +1,10 @@
+[Unit]
+Description=Renew the wildcard certificate
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/certbot renew --quiet \
+    --config-dir %h/.appdata/seterlab/certbot/config \
+    --work-dir %h/.appdata/seterlab/certbot/work \
+    --logs-dir %h/.appdata/seterlab/certbot/logs \
+    --deploy-hook "podman exec nginx nginx -s reload"

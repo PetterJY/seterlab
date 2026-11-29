@@ -15,7 +15,7 @@ The services are split between two Linux accounts:
 | Account | Runs | Reached from | Config |
 | --- | --- | --- | --- |
 | `petterjy` | My private services | The tailnet only | `private/` |
-| `public` | My public services| The internet | `public/` |
+| `public` | My public services | The internet | `public/` |
 
 
 The repo keeps everything for its public services in `public/`. That folder is copied to a separate `public` account on the server, which can't read the private account's files or open connections to the host, the LAN or the tailnet.
