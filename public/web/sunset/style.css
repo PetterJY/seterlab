@@ -1,0 +1,254 @@
+:root {
+  --ink: #2a0f3d;
+  --cream: #fff4e6;
+  --pink: #ff5fa2;
+  --peach: #ffb38a;
+  --teal: #2ec4b6;
+  --purple: #6a2c91;
+  --display: Impact, "Haettenschweiler", "Arial Narrow Bold", "Arial Black", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.defs {
+  position: absolute;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+/* Sunset scene */
+
+.scene {
+  position: relative;
+  height: min(78vh, 40rem);
+  min-height: 26rem;
+  overflow: hidden;
+  background: linear-gradient(
+    #3b1b6b 0%,
+    #8a2f8f 28%,
+    #e5468f 50%,
+    #ff8a6b 66%,
+    #ffc87a 78%
+  );
+}
+
+.sun {
+  position: absolute;
+  bottom: 18%;
+  left: 50%;
+  width: min(60vw, 26rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(#ffe98a, #ff7aa8 75%);
+  transform: translateX(-50%);
+  mask-image: linear-gradient(
+    #000 55%,
+    transparent 55% 59%,
+    #000 59% 66%,
+    transparent 66% 70%,
+    #000 70% 76%,
+    transparent 76% 81%,
+    #000 81% 86%,
+    transparent 86% 92%,
+    #000 92%
+  );
+}
+
+.sea {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 22%;
+  background:
+    repeating-linear-gradient(
+      transparent 0 10px,
+      rgb(255 255 255 / 0.18) 10px 12px
+    ),
+    linear-gradient(#ff7aa8, #6a2c91 40%, #2a0f3d);
+}
+
+.palm {
+  position: absolute;
+  bottom: 15%;
+  color: #1c0a2b;
+}
+
+.p1 {
+  left: -2%;
+  width: 14rem;
+  height: 28rem;
+  transform: rotate(6deg);
+}
+
+.p2 {
+  left: 9%;
+  width: 9rem;
+  height: 18rem;
+  transform: rotate(-4deg);
+}
+
+.p3 {
+  right: -1%;
+  width: 12rem;
+  height: 24rem;
+  transform: scaleX(-1) rotate(4deg);
+}
+
+.title {
+  position: absolute;
+  top: 18%;
+  left: 50%;
+  width: 100%;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+h1 {
+  margin: 0;
+  background: linear-gradient(#fff6c2 10%, #ffb3d1 45%, #ff5fa2 60%, #9b4dff 95%);
+  background-clip: text;
+  color: transparent;
+  font-family: var(--display);
+  font-size: clamp(4rem, 15vw, 9.5rem);
+  letter-spacing: 0.01em;
+  line-height: 1;
+  text-transform: uppercase;
+  transform: skewX(-10deg) rotate(-4deg);
+  filter: drop-shadow(4px 4px 0 var(--ink)) drop-shadow(0 0 30px rgb(255 95 162 / 0.6));
+  -webkit-text-stroke: 2px var(--ink);
+}
+
+.sub {
+  display: inline-block;
+  margin: 1rem 0 0;
+  padding: 0.3rem 1rem;
+  background: var(--teal);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  transform: rotate(-4deg);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+/* Postcards */
+
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 1rem;
+}
+
+h2 {
+  margin: 0 0 2rem;
+  font-family: var(--display);
+  font-size: 2.25rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.postcards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 13rem;
+  padding: 1.5rem;
+  border: 3px solid var(--ink);
+  border-radius: 0.5rem;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 8px 8px 0 var(--ink);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.c1 {
+  background: linear-gradient(160deg, #ffd6a5, #ff8fb8 60%, #c77dff);
+  transform: rotate(-2deg);
+}
+
+.c2 {
+  background: linear-gradient(160deg, #b8f2e6, #5ec8d8 60%, #7b6cf6);
+  transform: rotate(1.5deg);
+}
+
+a.card:hover {
+  transform: rotate(0) translate(-3px, -3px);
+  box-shadow: 12px 12px 0 var(--ink);
+}
+
+.stamp {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.4rem 0.6rem;
+  border: 2px dashed var(--ink);
+  background: var(--cream);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transform: rotate(8deg);
+}
+
+.greet {
+  margin-top: auto;
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-size: 1.5rem;
+}
+
+.name {
+  font-family: var(--display);
+  font-size: 2.25rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.desc {
+  margin-top: 0.4rem;
+  font-weight: 600;
+}
+
+.soon {
+  filter: saturate(0.5);
+  opacity: 0.8;
+}
+
+footer {
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+footer a {
+  color: var(--purple);
+  font-weight: 700;
+}
+
+/* Impact has a single weight. Systems without it fall back to a heavy sans. */
+h1,
+h2,
+.name,
+.tile {
+  font-weight: 900;
+  font-synthesis: none;
+}

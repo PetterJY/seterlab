@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seterlab</title>
+  <link rel="stylesheet" href="08-vice-sunset.css">
+</head>
+<body>
+  <svg width="0" height="0" class="defs" aria-hidden="true">
+    <symbol id="palm" viewBox="0 0 100 200">
+      <path d="M52 200C50 150 46 110 54 60" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+      <path fill="currentColor" d="M54 60C30 45 10 50 0 70 15 58 35 56 54 60Z"/>
+      <path fill="currentColor" d="M54 60C75 42 95 48 100 68 88 56 70 55 54 60Z"/>
+      <path fill="currentColor" d="M54 60C40 35 25 25 10 28 28 32 42 44 54 60Z"/>
+      <path fill="currentColor" d="M54 60C65 32 82 22 96 26 80 32 66 44 54 60Z"/>
+      <path fill="currentColor" d="M54 60C38 65 25 80 22 98 32 82 42 70 54 60Z"/>
+      <path fill="currentColor" d="M54 60C72 66 84 82 86 100 76 84 66 70 54 60Z"/>
+    </symbol>
+  </svg>
+
+  <header class="scene">
+    <div class="sun" aria-hidden="true"></div>
+    <svg class="palm p1" aria-hidden="true"><use href="#palm"/></svg>
+    <svg class="palm p2" aria-hidden="true"><use href="#palm"/></svg>
+    <svg class="palm p3" aria-hidden="true"><use href="#palm"/></svg>
+    <div class="sea" aria-hidden="true"></div>
+
+    <div class="title">
+      <h1>Seterlab</h1>
+      <p class="sub">Home server · Est. 2026</p>
+    </div>
+  </header>
+
+  <main>
+    <h2>Pick a destination</h2>
+    <ul class="postcards">
+      <li>
+        <a class="card c1" href="https://rental.seterlab.no">
+          <span class="stamp">Demo</span>
+          <span class="greet">Greetings from</span>
+          <span class="name">Ålesund Rental</span>
+          <span class="desc">A full-stack rental web app.</span>
+        </a>
+      </li>
+      <li>
+        <div class="card c2 soon">
+          <span class="stamp">Soon</span>
+          <span class="greet">Coming soon</span>
+          <span class="name">Next project</span>
+          <span class="desc">Something new is on the way.</span>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <footer>
+    <a href="https://github.com/PetterJY">GitHub</a>
+  </footer>
+</body>
+</html>

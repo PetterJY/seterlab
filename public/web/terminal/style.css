@@ -1,0 +1,144 @@
+:root {
+  --bg: #0b0e0c;
+  --win: #101411;
+  --fg: #c8f7d0;
+  --green: #4ade80;
+  --dim: #5f7a66;
+  --amber: #fbbf24;
+  --link: #67e8f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1.5rem;
+  background: radial-gradient(ellipse at top, #13201a, var(--bg) 70%);
+  color: var(--fg);
+  font-family: ui-monospace, "JetBrains Mono", "DejaVu Sans Mono", Menlo, monospace;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.window {
+  width: 100%;
+  max-width: 46rem;
+  overflow: hidden;
+  border: 1px solid #1f2a22;
+  border-radius: 0.6rem;
+  background: var(--win);
+  box-shadow: 0 30px 80px rgb(0 0 0 / 0.6), 0 0 0 1px rgb(74 222 128 / 0.05);
+}
+
+.titlebar {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid #1f2a22;
+  background: #151b17;
+}
+
+.dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: #3a463d;
+}
+
+.title {
+  flex: 1;
+  margin-right: 2.6rem;
+  color: var(--dim);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.screen {
+  padding: 1.5rem 1.75rem 2rem;
+}
+
+.banner {
+  margin: 0 0 0.5rem;
+  color: var(--green);
+  font-size: 0.85rem;
+  line-height: 1.15;
+  text-shadow: 0 0 12px rgb(74 222 128 / 0.45);
+  overflow-x: auto;
+}
+
+p {
+  margin: 0.25rem 0;
+}
+
+.cmd {
+  margin-top: 1.5rem;
+}
+
+.prompt {
+  color: var(--green);
+}
+
+.dim {
+  color: var(--dim);
+}
+
+.ls {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ls li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+}
+
+.perm {
+  color: var(--dim);
+}
+
+.status {
+  color: var(--dim);
+}
+
+.status.up {
+  color: var(--amber);
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  background: var(--link);
+  color: var(--bg);
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.1em;
+  vertical-align: text-bottom;
+  background: var(--green);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
+  }
+}
