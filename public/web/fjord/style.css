@@ -170,6 +170,7 @@ h3 {
 
 footer {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   max-width: 44rem;
   margin: 4rem auto 0;
@@ -179,6 +180,25 @@ footer {
   font-size: 0.875rem;
 }
 
-footer a {
-  color: var(--muted);
+.social {
+  display: flex;
+  gap: 1rem;
+}
+
+.social a {
+  display: block;
+  opacity: 0.6;
+  transition: opacity 0.15s;
+}
+
+.social a:hover,
+.social a:focus-visible {
+  opacity: 1;
+}
+
+.social img {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
 }

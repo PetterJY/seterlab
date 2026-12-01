@@ -236,12 +236,38 @@ a.card:hover {
 
 footer {
   padding: 3rem 1.5rem;
-  text-align: center;
 }
 
-footer a {
-  color: var(--purple);
-  font-weight: 700;
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.social a {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: var(--cream);
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.social a:hover,
+.social a:focus-visible {
+  background: var(--peach);
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.social img {
+  display: block;
+  width: 1.6rem;
+  height: 1.6rem;
+  object-fit: contain;
 }
 
 /* Impact has a single weight. Systems without it fall back to a heavy sans. */
