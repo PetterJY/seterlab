@@ -17,6 +17,7 @@ Group=%G
 
 # Environment
 Environment=TZ=Europe/Oslo
+Secret=recyclarr_api_key,type=env,target=RECYCLARR_API_KEY
 Secret=radarr_api_key,type=env,target=RADARR_API_KEY
 Secret=sonarr_api_key,type=env,target=SONARR_API_KEY
 
