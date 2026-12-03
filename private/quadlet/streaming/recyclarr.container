@@ -1,0 +1,37 @@
+[Unit]
+Description=Recyclarr TRaSH Guides sync
+Wants=sonarr.service radarr.service
+After=sonarr.service radarr.service
+
+[Container]
+# Image
+Image=ghcr.io/recyclarr/recyclarr:9
+ContainerName=recyclarr
+HostName=recyclarr
+AutoUpdate=registry
+
+# User
+UserNS=keep-id
+User=%U
+Group=%G
+
+# Environment
+Environment=TZ=Europe/Oslo
+Secret=radarr_api_key,type=env,target=RADARR_API_KEY
+Secret=sonarr_api_key,type=env,target=SONARR_API_KEY
+
+# Network
+Network=media.network
+
+# Storage
+Volume=%h/.appdata/seterlab/streaming/recyclarr/config:/config:Z
+Volume=%h/repos/seterlab/private/recyclarr/configs:/config/configs:Z
+
+# Security
+NoNewPrivileges=true
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target
