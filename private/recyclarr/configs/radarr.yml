@@ -9,3 +9,9 @@ radarr:
     quality_profiles:
       - trash_id: d1d67249d3890e49bc12e275d989a7e9 # HD Bluray + WEB
       - trash_id: 722b624f9af1e492284c4bc842153a38 # [Anime] Remux-1080p
+
+    media_naming:
+      folder: jellyfin-tmdb
+      movie:
+        rename: true
+        standard: jellyfin-tmdb

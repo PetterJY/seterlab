@@ -10,3 +10,12 @@ sonarr:
     quality_profiles:
       - trash_id: 9d142234e45d6143785ac55f5a9e8dc9 # WEB-1080p (Alternative)
       - trash_id: 20e0fc959f1f1704bed501f23bdae76f # [Anime] Remux-1080p
+
+    media_naming:
+      series: jellyfin-tvdb
+      season: default
+      episodes:
+        rename: true
+        standard: default
+        daily: default
+        anime: default
