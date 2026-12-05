@@ -13,19 +13,23 @@
         description: Media Discovery
     - Sonarr:
         icon: /icons/sonarr.png
-        href: https://Sonarr.seterlab.no/
+        href: https://sonarr.seterlab.no/
         description: TV Show Management
     - Radarr:
         icon: /icons/radarr.png
-        href: https://Radarr.seterlab.no/
+        href: https://radarr.seterlab.no/
         description: Movie Management
+    - Bazarr:
+        icon: /icons/bazarr.png
+        href: https://bazarr.seterlab.no/
+        description: Subtitle Management
     - Prowlarr:
         icon: /icons/prowlarr.png
-        href: https://Prowlarr.seterlab.no/
+        href: https://prowlarr.seterlab.no/
         description: Indexer Management
     - SABnzbd:
         icon: /icons/sabnzbd-light.png
-        href: https://SABnzbd.seterlab.no/
+        href: https://sabnzbd.seterlab.no/
         description: Usenet Downloader
 
 - Websites:
